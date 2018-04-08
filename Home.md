@@ -20,4 +20,4 @@ And the last function, as i said earlier, works only on Windows.
 
 **TickMeasurer::mesure_exec_ticks(_Callable_, _args_)** used to counе single system timer ticks required to execuеe _Callable_ object passing args in.
 
-You can fing examples of using it in **examples.cpp** file.
+You can find examples of using it in **examples.cpp** file.
