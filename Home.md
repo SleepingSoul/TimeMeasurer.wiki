@@ -15,3 +15,9 @@ You should understand, that possibility of measuring time in nanoseconds depends
 **TimeMeasurer <_Ratio_>::measure_exec_time(_Callable_, _args_)** used to simply measure execution time of _Callable_ object, passing in _args_. It returns _long double_ result - measured time.
 
 **TimeMeasurer <_Ratio_>::async_measure_exec_time(_Callable_, _args_)** used to start different thread and execute _Callable_ object in it. It returns **std::future <_long double_>** object - future result of caclulated time.
+
+And the last function, as i said earlier, works only on Windows. 
+
+**TickMeasurer::mesure_exec_ticks(_Callable_, _args_)** used to counе single system timer ticks required to execuеe _Callable_ object passing args in.
+
+You can fing examples of using it in **examples.cpp** file.
