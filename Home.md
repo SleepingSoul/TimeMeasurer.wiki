@@ -18,6 +18,12 @@ You should understand, that possibility of measuring time in nanoseconds depends
 
 And the last function, as i said earlier, works only on Windows. 
 
-**TickMeasurer::mesure_exec_ticks(_Callable_, _args_)** used to counе single system timer ticks required to execuеe _Callable_ object passing args in.
+**TickMeasurer::mesure_exec_ticks(_Callable_, _args_)** used to count single system timer ticks required to execute _Callable_ object passing args in.
+
+   Also, there is 2 classes that provide you an opportunity to measure time without passing Callable objects in it. Those classes use RAII idiom to measure its lifetime.
+
+**TimeGuard <_Ratio_>** used to measure its lifetime. Its destructor will save a value in reference passed while initialization.
+
+**TickGuard** is the same, but it counts _ticks_ instead of time. It requires Windows OS.
 
 You can find examples of using it in **examples.cpp** file.
